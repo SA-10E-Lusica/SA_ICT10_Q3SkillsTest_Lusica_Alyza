@@ -1,0 +1,48 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+    <title>Skills Test 3rd Quarter</title>
+
+<style> 
+.card {width: 500px; max-width: 90%; background-color: rgba(140,161,158, 0.95); padding: 40px; border-radius: 15px; text-align: center;}
+.card h3 {font-size: 28px; font-weight: bold;}
+.form-control {font-size: 18px; padding: 12px;}
+.btn {font-size: 18px; padding: 10px;}
+#output {font-size: 18px; font-weight: bold;}
+body {background-image: url('bg.png'); background-size: cover; background-repeat: no-repeat; min-height: 100vh; display: flex; justify-content: center; align-items: center;} 
+</style>
+
+</head>
+
+<body class="d-flex justify-content-center align-items-center vh-100">
+    <div class="card p-4">
+        <h3 class="text-center mb-4">Create Account</h3>
+
+        <form>
+            <div class="mb-3">
+                <input type="text" id="username" class="form-control" placeholder="Username">
+            </div>
+
+            <div class="mb-3">
+                <input type="password" id="password" class="form-control" placeholder="Password">
+            </div>
+
+            <div class="d-grid">
+                <input type="button" py-click="account_creation" value="Sign up" class="btn btn-light">
+            </div>
+        </form>
+
+        <div id="output" class="mt-3 text-center"></div>
+    </div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
